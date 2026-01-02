@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="base::layout(~{::section})">
+	<head>
+		<meta charset="ISO-8859-1">
+		<title></title>
+	</head>
+	<body>
+		<section>
+
+			<div class="container p-5">
+				<div class="row">
+					
+					<div class="col-md-8 p-4 offset-md-2">
+							
+							<div class="card-body">
+								<form action="/saveCar" method="post" enctype="multipart/form-data">
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Marque</label>
+											<input class="form-control" name="brand" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Modèle</label>
+											<input class="form-control" name="model" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Type</label>
+											<input class="form-control" name="typeCar" type="text" required>
+										</div>
+									</div><br>
+									
+									<button type="submit" class="btn btn-primary col-md-2">valider</button>
+									
+								</form>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</section>
+	</body>
+</html>

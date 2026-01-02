@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="base::layout(~{::section})">
+	<head>
+		<meta charset="ISO-8859-1">
+		<title></title>
+	</head>
+	<body>
+		<section>
+
+			<div class="container p-5">
+				<div class="row">
+					
+					<div class="col-md-8 p-4 offset-md-2">
+							
+							<div class="card-body">
+								<form action="/saveDriver" method="post" enctype="multipart/form-data">
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Nom</label>
+											<input class="form-control" name="firstName" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Prénom</label>
+											<input class="form-control" name="lastName" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Adresse</label>
+											<input class="form-control" name="address" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Téléphone</label>
+											<input class="form-control" name="phoneNumber" type="text" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Email</label>
+											<input class="form-control" name="email" type="email" required>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col">
+											<label class="form-label">Photo</label>
+											<input class="form-control" name="driverImage" type="file" required>
+										</div>
+									</div><br>
+									
+									<button type="submit" class="btn btn-primary col-md-2">valider</button>
+									
+								</form>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</section>
+	</body>
+</html>

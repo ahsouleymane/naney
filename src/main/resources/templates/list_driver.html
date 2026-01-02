@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="base::layout(~{::section})">
+	<head>
+		<meta charset="ISO-8859-1">
+		<title></title>
+	</head>
+	<body>
+		
+		<section>
+			<div class="container-fluid mt-5 p-5">
+							
+				<div class="row">
+					<div class="col">
+						<p class="text-center fs-3 fw-bold">Liste des Conducteurs</p><hr>
+						
+						<div class="row align-items-center px-4 py-3">
+						  <div class="col-12 d-flex justify-content-between align-items-center">
+						    
+						    <!-- 🔍 Formulaire de recherche -->
+						    <!--<form action="/admin/products" method="get" class="d-flex w-100 me-3">
+						      <div class="input-group w-100" style="max-width: 400px;">
+						        <input type="text" class="form-control" name="ch" placeholder="Saisir produit">
+						        <button type="submit" class="btn btn-dark">
+						          <i class="fa fa-search"></i> Recherche
+						        </button>
+						      </div>
+						    </form>-->
+	
+						    <!-- 🔙 Bouton retour -->
+						    <a href="/addDriver" class="col-md-2 btn btn-info fw-bold" style="max-width: 100px;">
+						      <i class="fa-solid fa-arrow-circle-left"></i> Retour
+						    </a>
+	
+						  </div>
+					</div>
+				</div>
+				
+				<div class="row">
+					<div class="col">
+						<div class="card card-sh">
+							<div class="card-body">
+								<table class="table">
+								  <thead>
+								    <tr>
+								      <th scope="col">Nom</th>
+								      <th scope="col">Prénom</th>
+									  <th scope="col">Téléphone</th>
+									  <th scope="col">Email</th>
+									  <th scope="col">Adresse</th>
+									  <th scope="col">Photo</th>
+									  <th scope="col">Action</th>
+								    </tr>
+								  </thead>
+								  <tbody>
+								    <tr th:each="d:${driver}">
+								      <td>[[${d.firstName}]]</td>
+								      <td>[[${d.lastName}]]</td>
+									  <td>[[${d.phoneNumber}]]</td>
+									  <td>[[${d.email}]]</td>
+									  <td>[[${d.address}]]</td>
+									  <td><img th:src="@{'/img/driver_img/'+${d.image}}" width="80px" height="80px"></td>
+									  <td>
+										
+									  </td>
+								    </tr>
+								  </tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+	</body>
+</html>
